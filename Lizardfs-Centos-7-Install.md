@@ -156,7 +156,7 @@ That's it . Now we have world’s best highly reliable  open source data server/
 
 We can add more chunk servers and shadow servers for  data security and high availability .
 
-                   7.  Recover deleted files from trash bin
+                   6.  Recover deleted files from trash bin
 
   # mfsmount /trash -H mfsmaster -o mfsmeta
   
